@@ -1,0 +1,1791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NE Explorer | Explore the Unexplored</title>
+
+<meta name="description" content="Discover Northeast India with NE Explorer. Explore beautiful destinations, mountains, cultures, adventures and unforgettable travel experiences.">
+
+<meta name="keywords" content="NE Explorer, Northeast India Tourism, Assam Tourism, Meghalaya Tourism, Arunachal Pradesh Tourism">
+
+<meta name="author" content="Nur Mahammad Ali">
+
+<link rel="icon" href="logo.webp" type="image/webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =================================
+   GLOBAL DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #25352d;
+    background: white;
+}
+
+:root {
+    --green: #174a35;
+    --dark: #0d2e21;
+    --gold: #d4ae66;
+    --light: #f5f7f3;
+    --grey: #69766e;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 95px 0;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 17px 0;
+    background: rgba(8, 30, 22, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.brand img  {
+    width: 53px;
+    height: 53px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand-name span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-contact {
+    background: var(--gold);
+    color: #102d20 !important;
+    padding: 13px 23px;
+    border-radius: 30px;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 28px;
+    background: none;
+    border: none;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 760px;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(5, 25, 17, .78),
+        rgba(5, 25, 17, .22)
+    ),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=3840&q=90');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding-top: 60px;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 650px;
+    color: #eeeeee;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 800;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #142c20;
+}
+
+.btn-gold:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--green);
+}
+
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+.heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.heading small {
+    color: #ad8745;
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    color: var(--dark);
+    margin: 15px 0;
+}
+
+.heading p {
+    max-width: 680px;
+    margin: auto;
+    color: var(--grey);
+    line-height: 1.8;
+}
+
+
+/* =================================
+   ABOUT INTRO
+================================= */
+
+.introduction {
+    background: var(--light);
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.intro-text small {
+    color: #ad8745;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.intro-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: var(--dark);
+    margin: 18px 0;
+}
+
+.intro-text p {
+    line-height: 1.9;
+    color: var(--grey);
+    margin-bottom: 17px;
+}
+
+.intro-text ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.intro-text li {
+    margin: 14px 0;
+    font-weight: 600;
+}
+
+.intro-text li::before {
+    content: "✓";
+    color: #ad8745;
+    margin-right: 12px;
+}
+
+
+/* =================================
+   DESTINATIONS
+================================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    height: 330px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.1);
+}
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 25%,
+        rgba(0,0,0,.85)
+    );
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 24px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+
+.destination-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.destination-info p {
+    font-size: 12px;
+}
+
+
+/* =================================
+   EXPERIENCES
+================================= */
+
+.experiences {
+    background: var(--light);
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.experience-card {
+    padding: 35px;
+    background: white;
+    border-radius: 8px;
+    transition: .3s;
+    border-bottom: 3px solid transparent;
+}
+
+.experience-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--gold);
+}
+
+.experience-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.experience-card h3 {
+    font-size: 20px;
+    color: var(--dark);
+    margin-bottom: 13px;
+}
+
+.experience-card p {
+    color: var(--grey);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* =================================
+   TRAVEL PACKAGES
+================================= */
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.package-info {
+    padding: 25px;
+}
+
+.package-info small {
+    color: #b38c49;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.package-info h3 {
+    color: var(--dark);
+    font-size: 22px;
+    margin: 13px 0;
+}
+
+.package-info p {
+    color: var(--grey);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.package-info a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--green);
+    font-weight: 800;
+}
+
+
+/* =================================
+   WHY CHOOSE US
+================================= */
+
+.why-us {
+    background: var(--dark);
+    color: white;
+}
+
+.why-us .heading h2 {
+    color: white;
+}
+
+.why-us .heading p {
+    color: #c2d0c7;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.why-card h3 {
+    color: var(--gold);
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #d0dcd4;
+    font-size: 14px;
+}
+
+
+/* =================================
+   FOUNDER SECTION
+================================= */
+
+.founder {
+    background: var(--light);
+}
+
+.founder-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.founder-photo img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+.founder-text small {
+    color: #ad8745;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.founder-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark);
+    font-size: 39px;
+    margin: 17px 0;
+}
+
+.founder-text h3 {
+    font-size: 18px;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.founder-text p {
+    color: var(--grey);
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.founder-signature {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: var(--grey);
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.contact-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.contact-item strong {
+    color: var(--green);
+}
+
+.contact-form {
+    padding: 35px;
+    background: var(--light);
+    border-radius: 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 16px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+}
+
+
+/* =================================
+   SOCIAL MEDIA
+================================= */
+
+.social {
+    background: var(--light);
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    background: var(--green);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #09251a;
+    color: white;
+    padding: 60px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-brand img {
+    width: 55px;
+    height: 55px;
+    background: white;
+    border-radius: 50%;
+}
+
+.footer-brand h3 {
+    color: var(--gold);
+    font-size: 23px;
+}
+
+.footer-grid p {
+    color: #b9c9bf;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.footer-grid h4 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.footer-grid a {
+    display: block;
+    color: #c4d1c9;
+    margin-bottom: 13px;
+    font-size: 14px;
+}
+
+.footer-grid a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #345344;
+    padding-top: 25px;
+    color: #b9c9bf;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   FLOATING WHATSAPP
+================================= */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #25D366;
+    color: white;
+
+    font-size: 29px;
+    font-weight: 800;
+
+    border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media(max-width: 900px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experience-grid,
+    .package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    section {
+        padding: 65px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 5%;
+        width: 90%;
+        background: white;
+        color: var(--dark);
+        flex-direction: column;
+        padding: 25px;
+        border-radius: 8px;
+        align-items: stretch;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        color: var(--dark);
+    }
+
+    .nav-contact {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 700px;
+        height: auto;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h2 {
+        font-size: 15px;
+    }
+
+    .intro-grid,
+    .founder-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-grid,
+    .experience-grid,
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 340px;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .founder-photo img {
+        height: 400px;
+    }
+
+    .intro-image img {
+        height: 300px;
+    }
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<a href="#home" class="brand">
+
+<img src="logo.webp" alt="NE Explorer Logo">
+
+<div class="brand-name">
+NE <span>EXPLORER</span>
+</div>
+
+</a>
+
+
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+
+<ul class="nav-links" id="navLinks">
+
+<li><a href="#home" onclick="closeMenu()">Home</a></li>
+
+<li><a href="#destinations" onclick="closeMenu()">Destinations</a></li>
+
+<li><a href="#experiences" onclick="closeMenu()">Experiences</a></li>
+
+<li><a href="#packages" onclick="closeMenu()">Packages</a></li>
+
+<li><a href="#founder" onclick="closeMenu()">Founder</a></li>
+
+<li><a href="#contact" class="nav-contact" onclick="closeMenu()">Contact Us</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="hero-label">
+DISCOVER NORTHEAST INDIA
+</div>
+
+<h1>
+Explore the <span>Unexplored.</span>
+</h1>
+
+<h2>
+Discover Beyond Boundaries.
+</h2>
+
+<p>
+Welcome to NE Explorer – your gateway to the extraordinary
+beauty of Northeast India.
+
+Discover breathtaking mountains, crystal-clear rivers,
+hidden villages, rich cultures and unforgettable adventures.
+</p>
+
+<a href="#destinations" class="btn btn-gold">
+EXPLORE DESTINATIONS →
+</a>
+
+<a href="#contact" class="btn btn-outline">
+PLAN YOUR JOURNEY
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- INTRODUCTION -->
+
+<section class="introduction">
+
+<div class="container">
+
+<div class="intro-grid">
+
+<div class="intro-image">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85" alt="Mountain and lake landscape">
+
+</div>
+
+
+<div class="intro-text">
+
+<small>WELCOME TO NE EXPLORER</small>
+
+<h2>Discover the Extraordinary Beauty of Northeast India</h2>
+
+<p>
+Northeast India is one of the most beautiful and culturally
+diverse regions of India.
+</p>
+
+<p>
+From the mighty Himalayas and green valleys to beautiful
+rivers, traditional villages and vibrant festivals,
+every destination has a unique story to tell.
+</p>
+
+<p>
+NE Explorer aims to bring these extraordinary destinations
+closer to travellers through exploration, travel information
+and meaningful experiences.
+</p>
+
+<ul>
+
+<li>Explore eight beautiful states</li>
+
+<li>Discover hidden destinations</li>
+
+<li>Experience local cultures</li>
+
+<li>Travel, explore and create memories</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- DESTINATIONS -->
+
+<section id="destinations">
+
+<div class="container">
+
+<div class="heading">
+
+<small>EXPLORE NORTHEAST INDIA</small>
+
+<h2>Eight States. Endless Discoveries.</h2>
+
+<p>
+Explore the unique beauty, traditions and natural wonders
+of India's Northeast.
+</p>
+
+</div>
+
+
+<div class="destination-grid">
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85" alt="Assam nature">
+
+<div class="destination-info">
+<h3>Assam</h3>
+<p>Kaziranga • Majuli • Guwahati</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85" alt="Meghalaya landscape">
+
+<div class="destination-info">
+<h3>Meghalaya</h3>
+<p>Shillong • Dawki • Cherrapunji</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Arunachal mountains">
+
+<div class="destination-info">
+<h3>Arunachal Pradesh</h3>
+<p>Tawang • Ziro • Dirang</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=85" alt="Nagaland mountains">
+
+<div class="destination-info">
+<h3>Nagaland</h3>
+<p>Kohima • Dzukou Valley</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Manipur nature">
+
+<div class="destination-info">
+<h3>Manipur</h3>
+<p>Imphal • Loktak Lake</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=85" alt="Mizoram forest">
+
+<div class="destination-info">
+<h3>Mizoram</h3>
+<p>Aizawl • Reiek</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85" alt="Tripura forest">
+
+<div class="destination-info">
+<h3>Tripura</h3>
+<p>Neermahal • Unakoti</p>
+</div>
+
+</div>
+
+
+<div class="destination-card">
+
+<img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1200&q=85" alt="Sikkim mountains">
+
+<div class="destination-info">
+<h3>Sikkim</h3>
+<p>Gangtok • Nathula</p>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- EXPERIENCES -->
+
+<section class="experiences" id="experiences">
+
+<div class="container">
+
+<div class="heading">
+
+<small>TRAVEL YOUR WAY</small>
+
+<h2>Experiences Beyond Ordinary</h2>
+
+<p>
+Every journey is an opportunity to discover something new.
+</p>
+
+</div>
+
+
+<div class="experience-grid">
+
+
+<div class="experience-card">
+<div class="experience-icon">🏔️</div>
+<h3>Mountain Adventures</h3>
+<p>Explore beautiful mountains, valleys, trekking routes and scenic landscapes.</p>
+</div>
+
+
+<div class="experience-card">
+<div class="experience-icon">🌿</div>
+<h3>Nature & Wildlife</h3>
+<p>Discover national parks, forests, rivers and extraordinary biodiversity.</p>
+</div>
+
+
+<div class="experience-card">
+<div class="experience-icon">🏡</div>
+<h3>Village Tourism</h3>
+<p>Experience traditional villages, local lifestyles and authentic hospitality.</p>
+</div>
+
+
+<div class="experience-card">
+<div class="experience-icon">🏍️</div>
+<h3>Bike Adventures</h3>
+<p>Discover beautiful roads, mountain routes and unforgettable road trips.</p>
+</div>
+
+
+<div class="experience-card">
+<div class="experience-icon">🎭</div>
+<h3>Culture & Festivals</h3>
+<p>Explore traditional festivals, local food, music and cultural heritage.</p>
+</div>
+
+
+<div class="experience-card">
+<div class="experience-icon">📸</div>
+<h3>Photography Tours</h3>
+<p>Capture beautiful landscapes, wildlife and unforgettable travel moments.</p>
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- PACKAGES -->
+
+<section id="packages">
+
+<div class="container">
+
+<div class="heading">
+
+<small>PLAN YOUR JOURNEY</small>
+
+<h2>Explore Our Travel Ideas</h2>
+
+<p>
+Discover sample travel experiences and contact us
+for personalised travel planning.
+</p>
+
+</div>
+
+
+<div class="package-grid">
+
+
+<div class="package-card">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85" alt="Meghalaya">
+
+<div class="package-info">
+
+<small>MEGHALAYA</small>
+
+<h3>Discover Meghalaya</h3>
+
+<p>
+Explore Shillong, Cherrapunji, Dawki and the beautiful
+landscapes of Meghalaya.
+</p>
+
+<a href="#contact">ENQUIRE NOW →</a>
+
+</div>
+
+</div>
+
+
+<div class="package-card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Arunachal">
+
+<div class="package-info">
+
+<small>ARUNACHAL PRADESH</small>
+
+<h3>Explore Tawang</h3>
+
+<p>
+Discover breathtaking mountain landscapes, monasteries
+and peaceful destinations.
+</p>
+
+<a href="#contact">ENQUIRE NOW →</a>
+
+</div>
+
+</div>
+
+
+<div class="package-card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85" alt="Assam">
+
+<div class="package-info">
+
+<small>ASSAM</small>
+
+<h3>Experience Assam</h3>
+
+<p>
+Discover Kaziranga, Majuli, Guwahati and Assam's
+beautiful cultural heritage.
+</p>
+
+<a href="#contact">ENQUIRE NOW →</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us">
+
+<div class="container">
+
+<div class="heading">
+
+<small>OUR VISION</small>
+
+<h2>Discover More. Experience More.</h2>
+
+<p>
+Our vision is to introduce the incredible beauty
+of Northeast India to travellers around the world.
+</p>
+
+</div>
+
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>08</h3>
+<p>States to Discover</p>
+</div>
+
+<div class="why-card">
+<h3>∞</h3>
+<p>Places to Explore</p>
+</div>
+
+<div class="why-card">
+<h3>01</h3>
+<p>Beautiful Region</p>
+</div>
+
+<div class="why-card">
+<h3>∞</h3>
+<p>Memories to Create</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="heading">
+
+<small>GET IN TOUCH</small>
+
+<h2>Let's Plan Your Next Adventure</h2>
+
+<p>
+Have a destination in mind?
+Contact NE Explorer and start planning your journey.
+</p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-info">
+
+<h3>Connect With NE Explorer</h3>
+
+<p>
+We welcome your travel enquiries, collaboration
+proposals and questions.
+</p>
+
+
+<div class="contact-item">
+<strong>Founder</strong>
+<p>Mr. Nur Mahammad Ali</p>
+</div>
+
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+<p>+91 74292 02035</p>
+</div>
+
+
+<div class="contact-item">
+<strong>Email</strong>
+<p>nurmahammadali035@gmail.com</p>
+</div>
+
+
+<div class="contact-item">
+<strong>Location</strong>
+<p>Assam, Northeast India</p>
+</div>
+
+
+<div class="contact-item">
+<strong>Tagline</strong>
+<p>Explore the Unexplored.</p>
+</div>
+
+
+</div>
+
+
+
+<!-- WHATSAPP FORM -->
+
+<form class="contact-form" id="contactForm">
+
+<input
+type="text"
+id="name"
+placeholder="Your Full Name"
+required
+>
+
+<input
+type="email"
+id="email"
+placeholder="Your Email Address"
+required
+>
+
+<input
+type="tel"
+id="phone"
+placeholder="Your Phone Number"
+required
+>
+
+<select id="destination" required>
+
+<option value="">Select Your Destination</option>
+
+<option>Assam</option>
+<option>Meghalaya</option>
+<option>Arunachal Pradesh</option>
+<option>Nagaland</option>
+<option>Manipur</option>
+<option>Mizoram</option>
+<option>Tripura</option>
+<option>Sikkim</option>
+<option>Multiple States</option>
+
+</select>
+
+
+<input type="date" id="travelDate">
+
+
+<textarea
+id="message"
+placeholder="Tell us about your travel plans..."
+required
+></textarea>
+
+
+<button type="submit" class="btn btn-gold">
+
+SEND ENQUIRY VIA WHATSAPP →
+
+</button>
+
+</form>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="social">
+
+<div class="container">
+
+<div class="heading">
+
+<small>FOLLOW OUR JOURNEY</small>
+
+<h2>Follow NE Explorer</h2>
+
+<p>
+Discover travel stories, destination videos,
+photographs and adventures.
+</p>
+
+</div>
+
+
+<div class="social-links">
+
+
+<a href="https://youtube.com/@neexplorer1?si=LpyYLTw1Lf1RTOno"
+target="_blank">
+▶ YouTube
+</a>
+
+
+<a href="https://www.instagram.com/ne.explorer1?hvrq=MXd4dHlydXF2MDVoeA%3D%3D&utm_source=qr"
+target="_blank">
+◎ Instagram
+</a>
+
+
+<a href="https://wa.me/917429202035"
+target="_blank">
+WhatsApp
+</a>
+
+
+<a href="mailto:nurmahammadali035@gmail.com">
+✉ Email
+</a>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+
+<div>
+
+<div class="footer-brand">
+
+<img src="cm.png">
+
+<h3>NE EXPLORER</h3>
+
+</div>
+
+<p>
+Discover the extraordinary beauty of Northeast India.
+
+Explore mountains, rivers, cultures, villages
+and unforgettable adventures.
+
+</p>
+
+<br>
+
+<p><strong>Explore the Unexplored.</strong></p>
+
+</div>
+
+
+<div>
+
+<h4>QUICK LINKS</h4>
+
+<a href="#home">Home</a>
+<a href="#destinations">Destinations</a>
+<a href="#experiences">Experiences</a>
+<a href="#packages">Travel Ideas</a>
+<a href="#founder">Our Founder</a>
+
+</div>
+
+
+<div>
+
+<h4>CONTACT</h4>
+
+<a href="https://wa.me/917429202035">WhatsApp</a>
+
+<a href="mailto:nurmahammadali035@gmail.com">Email Us</a>
+
+<a href="https://youtube.com/@neexplorer1">YouTube</a>
+
+<a href="https://www.instagram.com/ne.explorer1/">Instagram</a>
+
+</div>
+
+
+</div>
+
+
+<div class="copyright">
+
+© <span id="year"></span> NE Explorer. All Rights Reserved.
+
+<br>
+
+Founded by Mr. Nur Mahammad Ali.
+
+<br>
+
+Explore the Unexplored.
+
+</div>
+
+
+</div>
+
+</footer>
+
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/917429202035"
+class="whatsapp"
+target="_blank"
+aria-label="Contact NE Explorer on WhatsApp">
+
+☎
+
+</a>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+
+// MOBILE MENU
+
+function toggleMenu() {
+
+document.getElementById("navLinks")
+.classList.toggle("active");
+
+}
+
+
+function closeMenu() {
+
+document.getElementById("navLinks")
+.classList.remove("active");
+
+}
+
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+// WHATSAPP ENQUIRY FORM
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+const whatsappNumber = "917429202035";
+
+const name =
+document.getElementById("name").value;
+
+const email =
+document.getElementById("email").value;
+
+const phone =
+document.getElementById("phone").value;
+
+const destination =
+document.getElementById("destination").value;
+
+const date =
+document.getElementById("travelDate").value;
+
+const message =
+document.getElementById("message").value;
+
+
+const whatsappMessage =
+
+`Hello NE Explorer!
+
+I would like to enquire about a trip.
+
+Name: ${name}
+
+Email: ${email}
+
+Phone: ${phone}
+
+Destination: ${destination}
+
+Travel Date: ${date}
+
+Travel Details:
+${message}
+
+Please share more information.
+
+Thank you.
+`;
+
+
+const url =
+"https://wa.me/" +
+whatsappNumber +
+"?text=" +
+encodeURIComponent(whatsappMessage);
+
+
+window.open(url, "_blank");
+
+});
+
+
+</script>
+
+</body>
+</html>
